@@ -1,0 +1,3 @@
+Hello!
+You are reading the content from my_file.txt
+^_^
