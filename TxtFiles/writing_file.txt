@@ -1,0 +1,2 @@
+ Hi im writing in this file via code
+ Appending another line via code using 'a' mode
